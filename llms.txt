@@ -1,0 +1,43 @@
+# Theme Store Partners: an open letter to Shopify's leadership
+
+> An open letter from Shopify Theme Store partners to Shopify's leadership. It asks for a viable business model today and a clearer understanding of the partners' place in Shopify's future. Theme Store partners can sign it until 31 January 2027.
+
+The letter says that many theme partners have seen a sustained decline in sales and revenue. Competition, the use of AI to build storefronts and changes in how merchants find and buy themes all contribute. Partners must sell only through the Theme Store, and concerns about its redesign (navigation, search, recommendations, visibility) remain unresolved. Merchants buy a theme once, but partners support and update it for years. Shopify Canvas raises questions about the future of the Theme Store, the compatibility of existing themes and the commercial opportunities for partners.
+
+## The letter
+
+- [An open letter to Shopify's leadership](https://themepartners.org/): the full letter, its sources and the list of partners who signed it.
+- [The letter as Markdown](https://themepartners.org/letter.md): the full text of the letter and its sources, without the page layout.
+
+## The four requests
+
+1. Appoint a dedicated Theme Store Product Manager, and restore direct and regular communication with theme partners.
+2. Improve the Theme Store and third-party theme discovery: more visibility for paid third-party themes in the Shopify admin, better design, navigation, search and filtering, rotation of featured and related themes, consistent review standards, performance analytics and marketplace data, and direct contact with merchants (with their consent).
+3. Establish a sustainable business model: temporarily restore the exemption from the 15% revenue share on the first $1 million in annual Theme Store revenue, and add revenue options such as renewable support plans, paid major upgrades and subscriptions, while respecting existing merchant entitlements.
+4. Define the future of theme partners: share a vision for the Theme Store, third-party themes and their compatibility with Shopify Canvas, and explore commercial opportunities in Canvas such as premium starting themes and paid design skills.
+
+## Sign
+
+- [Signature form](https://tally.so/r/VploAa): for Shopify Theme Store partners only. The organisers verify every signature before it appears on the site. Emails are never published.
+
+## Sources
+
+- [Shopify Partners blog, "Theme Store updates"](https://www.shopify.com/partners/blog/theme-store-updates) (13 June 2024): 15% revenue share on all theme earnings from 1 January 2025, the $1M subsidy phased out, and the theme discovery commitments.
+- [Shopify.dev, "Revenue share for Shopify Theme Store developers"](https://shopify.dev/docs/storefronts/themes/store/revenue-share)
+- [Shopify.dev, "Theme Store requirements"](https://shopify.dev/docs/storefronts/themes/store/requirements): Theme Store exclusivity, merchant support and bug-fix duties.
+- [Shopify News, "Introducing Canvas"](https://www.shopify.com/news/introducing-canvas) (1 October 2026)
+- [Shopify Developer Community, "Introducing Canvas"](https://community.shopify.dev/t/introducing-canvas-a-new-way-for-merchants-to-design-their-online-store-with-sidekick/38211) (1 October 2026)
+- [Shopify Developer Community, "Themes with 'New' tag 6/8 rows on Page 1"](https://community.shopify.dev/t/themes-with-new-tag-6-8-rows-on-page-1/27232) (15 December 2025): new themes fill six of the eight rows on page 1 of paid themes.
+- [Shopify Developer Community, "Theme Store 'Browse Themes'"](https://community.shopify.dev/t/theme-store-browse-themes/27873) (1 January 2026): the Browse Themes menu does not list the correct themes and cannot sort or filter them.
+- [Shopify Developer Community, "Home Page Still Excludes Themes"](https://community.shopify.dev/t/home-page-still-excludes-themes/27874) (1 January 2026): the "New to the Theme Store" slider shows only a few themes.
+- [Shopify Developer Community, "Shopify Partner Support"](https://community.shopify.dev/t/shopify-partner-support/28626) (22 January 2026): theme partners have no Partner Manager and no clear support channel.
+- [Shopify Developer Community, "Who is policing the presets in the theme store? Industry filter abuse"](https://community.shopify.dev/t/who-is-policing-the-presets-in-the-theme-store-industry-filter-abuse/32286) (16 March 2026): presets listed under the wrong industry in the Theme Store filters.
+- [Shopify Developer Community, "Theme updates not working"](https://community.shopify.dev/t/theme-updates-not-working/32603) (24 March 2026): theme updates remove merchants' customizations.
+- [Shopify Developer Community, "Has anyone noticed a sudden drop in theme sales lately?"](https://community.shopify.dev/t/has-anyone-noticed-a-sudden-drop-in-theme-sales-lately/32910) (2 April 2026): a partner reports daily theme sales at about half of the previous 12-month trend.
+- [Shopify Developer Community, "Theme Store discovery reduced for new merchants"](https://community.shopify.dev/t/theme-store-discovery-reduced-for-new-merchants/37670) (16 September 2026): the Theme Store card in the Shopify admin replaced by a free Shopify theme.
+- [Shopify Developer Community, "Is This Real? Theme store is dead?"](https://community.shopify.dev/t/is-this-real-theme-store-is-dead/38262) (3 October 2026): a partner reports that traffic to their theme on page 1 almost stopped.
+- [Shopify Developer Community, "Shopify: Reconsider the 15% revenue share to give Theme Partners some breathing room"](https://community.shopify.dev/t/shopify-reconsider-the-15-revenue-share-to-give-theme-partners-some-breathing-room/39634) (11 November 2026): a request to reduce or remove the 15% revenue share.
+
+## Optional
+
+- [The app developers' open letter](https://partnerletter.dev/): a separate letter from Shopify app developers, which inspired this one.

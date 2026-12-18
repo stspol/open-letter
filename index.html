@@ -1,0 +1,605 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <title>An open letter to Shopify | Theme Store Partners</title>
+    <meta name="description" content="Theme Store partners ask Shopify for dedicated leadership, better theme discovery, a sustainable business model, and a clear roadmap for themes and Canvas.">
+    <meta name="theme-color" content="#0B2A1C">
+
+    <link rel="canonical" href="https://themepartners.org/">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://themepartners.org/">
+    <meta property="og:site_name" content="Theme Store Partners">
+    <meta property="og:title" content="An open letter to Shopify from Theme Store partners">
+    <meta property="og:description" content="Theme Store partners ask Shopify for dedicated leadership, better theme discovery, a sustainable business model, and a clear roadmap for themes and Canvas.">
+    <meta property="og:image" content="https://themepartners.org/img/og.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="An open letter to Shopify's leadership, from Theme Store Partners. themepartners.org">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <!-- For AI agents: a short summary and the full letter as plain Markdown. -->
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="Summary for AI agents (llms.txt)">
+    <link rel="alternate" type="text/markdown" href="/letter.md" title="The letter as Markdown">
+
+    <script>document.documentElement.classList.replace('no-js','js')</script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400&family=Jersey+15&display=swap">
+
+    <style>
+        /* ------------------
+          tokens
+        ------------------ */
+        :root {
+        	/* palette */
+        	--scene: #0B2A1C;
+        	--sceneDeep: #071C13;
+        	--scenePixel: #12402A;
+        	--forest: #0E5A3A;
+        	--mint: #7CF2B0;
+        	--lime: #C6F36B;
+        	--paper: #F5EFDF;
+        	--paperLine: #E4D9BE;
+        	--ink: #1D1A15;
+        	--inkSoft: #5B5446;
+        	--hard: #020C07;
+        	--px: 4px; /* one "pixel" of the 8-bit scene */
+
+        	/* type */
+        	--fontSerif: "Newsreader", ui-serif, Georgia, Cambria, serif;
+        	--fontMono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+        	--fontPixel: "Jersey 15", var(--fontMono);
+        	--type-2: 1.2rem;
+        	--type-3: 1.4rem;
+        	--type-6: 2rem;
+        	--type-7: 2.2rem;
+        	--type-8: 2.4rem;
+        	--type-9: 2.8rem;
+        	--type-11: 3.6rem;
+
+        	/* space */
+        	--space-1: .4rem;
+        	--space-2: .8rem;
+        	--space-3: 1.2rem;
+        	--space-4: 1.6rem;
+        	--space-5: 2.4rem;
+        	--space-6: 3.2rem;
+        	--space-7: 4rem;
+        	--space-8: 4.8rem;
+        	--space-9: 6.4rem;
+        	--space-10: 8rem;
+
+        	/* colours that the paper letter swaps */
+        	--linkColor: var(--mint);
+        	--linkHover: var(--lime);
+        	--focus: var(--lime);
+        	--selectionBg: var(--lime);
+        	--selectionText: var(--ink);
+        }
+
+        /* ------------------
+          base
+        ------------------ */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; }
+
+        html {
+        	font-size: 62.5%; /* 1rem = 10px */
+        	-webkit-text-size-adjust: 100%;
+        	scroll-padding-top: var(--space-6);
+        	scrollbar-gutter: stable;
+        }
+        @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+        body {
+        	color: var(--paper);
+        	font: 400 clamp(1.6rem, .2vw + 1.6rem, 1.7rem) / calc(4px + 2ex) var(--fontSerif);
+        }
+
+        #app { display: flex; flex-direction: column; min-height: 100vh; }
+        main { flex: 1; }
+
+        h1, h2, h3 {
+        	margin: 0 0 .65em;
+        	font-family: var(--fontPixel);
+        	font-weight: 400;
+        	line-height: 1.25;
+        	text-wrap: balance;
+        }
+        p { margin: var(--pMargin, var(--space-2) 0); text-wrap: pretty; }
+        li { margin-block-end: var(--space-1); }
+        dd { margin: 0; }
+
+        a:not(.button) { color: var(--linkColor); text-decoration: none; text-underline-offset: .4rem; }
+        a:not(.button):hover { color: var(--linkHover); }
+
+        ::selection { background: var(--selectionBg); color: var(--selectionText); }
+        :focus-visible { outline-color: var(--focus); outline-offset: 3px; z-index: 1; }
+
+        .visually-hidden, .visually-hidden-focus:not(:focus-visible) {
+        	position: absolute !important; width: 1px !important; height: 1px !important;
+        	padding: 0 !important; margin: -1px !important; overflow: hidden !important;
+        	clip: rect(0 0 0 0) !important; white-space: nowrap !important; border: 0 !important;
+        }
+        .no-js .js { display: none; }
+
+        /* ------------------
+          scene
+        ------------------ */
+        body {
+        	/* 8-bit night sky: two star tiles of different sizes (so the repeat is hard to see)
+        	   over a stepped sky that stays fixed while the stars scroll. */
+        	background:
+        		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='344' height='344' shape-rendering='crispEdges'%3E%3Cg fill='%23F5EFDF' fill-opacity='.45'%3E%3Crect x='28' y='52' width='4' height='4'/%3E%3Crect x='212' y='24' width='4' height='4'/%3E%3Crect x='124' y='188' width='4' height='4'/%3E%3Crect x='300' y='252' width='4' height='4'/%3E%3Crect x='64' y='292' width='4' height='4'/%3E%3Crect x='268' y='124' width='4' height='4'/%3E%3C/g%3E%3Cg fill='%23C6F36B' fill-opacity='.5'%3E%3Crect x='236' y='104' width='4' height='12'/%3E%3Crect x='232' y='108' width='12' height='4'/%3E%3C/g%3E%3C/svg%3E"),
+        		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='536' height='536' shape-rendering='crispEdges'%3E%3Cg fill='%237CF2B0' fill-opacity='.3'%3E%3Crect x='404' y='60' width='4' height='4'/%3E%3Crect x='84' y='364' width='4' height='4'/%3E%3Crect x='488' y='412' width='4' height='4'/%3E%3Crect x='196' y='500' width='4' height='4'/%3E%3Crect x='320' y='244' width='4' height='4'/%3E%3Crect x='36' y='140' width='4' height='4'/%3E%3Crect x='452' y='236' width='4' height='4'/%3E%3C/g%3E%3Cg fill='%23F5EFDF' fill-opacity='.45'%3E%3Crect x='148' y='160' width='4' height='12'/%3E%3Crect x='144' y='164' width='12' height='4'/%3E%3C/g%3E%3C/svg%3E") 120px 200px,
+        		linear-gradient(#04120C 0 16%, #061710 16% 32%, #081D15 32% 48%, #0A2419 48% 64%, #0C2B1E 64% 80%, #0F3323 80%) fixed,
+        		var(--scene);
+        }
+
+        .label {
+        	font: 400 var(--type-2) / 1.5 var(--fontMono);
+        	letter-spacing: .08em;
+        	text-transform: uppercase;
+        	color: var(--mint);
+        }
+
+        /* controls: square, pixel, hard shadow */
+        .button {
+        	display: inline-flex; align-items: center; justify-content: center;
+        	margin: var(--space-1);
+        	padding: .75em 1.1em;
+        	border: 1px solid transparent;
+        	background: var(--lime);
+        	color: var(--ink);
+        	font: 400 var(--type-6) / 1 var(--fontPixel);
+        	letter-spacing: .03em;
+        	text-decoration: none;
+        	white-space: nowrap;
+        	cursor: pointer;
+        	user-select: none;
+        	box-shadow: var(--px) var(--px) 0 var(--hard);
+        	transition: translate 90ms steps(2), box-shadow 90ms steps(2);
+
+        	&:where(:hover, :focus-visible) {
+        		background: var(--mint);
+        		translate: calc(var(--px) * -1) calc(var(--px) * -1);
+        		box-shadow: calc(var(--px) * 2) calc(var(--px) * 2) 0 var(--hard);
+        	}
+        	&:active { translate: var(--px) var(--px); box-shadow: 0 0 0 var(--hard); }
+        }
+        .button.is-outline {
+        	background: transparent;
+        	color: var(--mint);
+        	border-color: var(--mint);
+        	box-shadow: none;
+        	&:where(:hover, :focus-visible) { background: var(--mint); color: var(--ink); box-shadow: calc(var(--px) * 2) calc(var(--px) * 2) 0 var(--hard); }
+        	&:active { box-shadow: 0 0 0 var(--hard); }
+        }
+        .skipTo { position: fixed; z-index: 99; inset: var(--space-3) auto auto var(--space-3); }
+
+        .progress {
+        	position: fixed; inset: 0 0 auto; z-index: 10;
+        	height: var(--px);
+        	background: var(--lime);
+        	transform-origin: left;
+        	scale: 0 1;
+        }
+        @supports (animation-timeline: scroll()) {
+        	.progress { animation: progress steps(48) both; animation-timeline: scroll(root); }
+        	@keyframes progress { to { scale: 1 1; } }
+        }
+
+        /* hero */
+        .hero {
+        	max-inline-size: 110rem;
+        	margin-inline: auto;
+        	padding: var(--space-9) var(--space-6) var(--space-8);
+        	text-align: center;
+
+        	h1 {
+        		font-size: clamp(5.6rem, 3rem + 5vw, 9.6rem);
+        		line-height: 1.05;
+        		max-inline-size: 22ch;
+        		margin: var(--space-4) auto var(--space-5);
+        		color: var(--paper);
+        		text-shadow: calc(var(--px) * 1.5) calc(var(--px) * 1.5) 0 var(--forest);
+        	}
+        }
+        .hero-actions {
+        	display: flex; flex-wrap: wrap; align-items: center;
+        	justify-content: center;
+        	gap: var(--space-4);
+        	margin-block: var(--space-6) var(--space-8);
+        }
+
+        /* ------------------
+          paper letter
+        ------------------ */
+        .letter {
+        	--linkColor: var(--forest);
+        	--linkHover: var(--ink);
+        	--focus: var(--forest);
+        	--selectionBg: var(--forest);
+        	--selectionText: var(--paper);
+
+        	max-inline-size: 84rem;
+        	margin: 0 auto var(--space-10);
+        	padding: var(--space-8) var(--space-9);
+        	background: var(--paper);
+        	color: var(--ink);
+        	line-height: 1.6;
+        	border: var(--px) solid var(--hard);
+        	box-shadow: calc(var(--px) * 3) calc(var(--px) * 3) 0 var(--hard);
+
+        	a { text-decoration: underline; }
+        }
+
+        .memo {
+        	display: grid; gap: var(--space-1);
+        	padding-block-end: var(--space-5);
+        	margin-block-end: var(--space-6);
+        	border-block-end: 2px dashed var(--paperLine);
+        	font: 400 var(--type-3) / 1.5 var(--fontMono);
+
+        	div { display: flex; gap: var(--space-3); }
+        	dt { min-inline-size: 6ch; font-weight: 600; text-transform: uppercase; color: var(--inkSoft); }
+        	dd { margin: 0; }
+        }
+
+        .prose {
+        	--pMargin: 0;
+
+        	> * + * { margin-block-start: var(--space-4); }
+
+        	h2 {
+        		font-size: var(--type-9);
+        		display: flex; align-items: center; gap: var(--space-3);
+        		margin-block: var(--space-8) var(--space-4);
+        		color: var(--forest);
+
+        		&::before {
+        			content: "";
+        			flex: none;
+        			inline-size: calc(var(--px) * 3); block-size: calc(var(--px) * 3);
+        			background: var(--lime);
+        			box-shadow: var(--px) var(--px) 0 var(--hard);
+        		}
+        	}
+        }
+
+        .salutation { font-style: italic; }
+
+        .pull {
+        	padding-inline-start: var(--space-4);
+        	border-inline-start: var(--px) solid var(--lime);
+        	font-weight: 600;
+        }
+
+        /* the requests: pixel counters */
+        .asks {
+        	list-style: none;
+        	padding: 0;
+        	display: grid;
+        	gap: var(--space-6);
+        	margin-block-start: var(--space-6);
+
+        	> li {
+        		position: relative;
+        		margin: 0;
+        		padding-inline-start: 7.2rem;
+
+        		> * + * { margin-block-start: var(--space-3); }
+
+        		&::before {
+        			content: counter(list-item, decimal-leading-zero);
+        			position: absolute; inset: 0 auto auto 0;
+        			padding: var(--space-2) var(--space-2) var(--space-1);
+        			font: 400 var(--type-8) / 1 var(--fontPixel);
+        			background: var(--forest);
+        			color: var(--lime);
+        			box-shadow: var(--px) var(--px) 0 var(--hard);
+        		}
+        	}
+
+        	h3 {
+        		font-size: var(--type-7);
+        		margin: 0;
+        		padding-block-start: var(--space-1);
+        		color: var(--ink);
+        	}
+        }
+
+
+        .signoff {
+        	margin-block-start: var(--space-6);
+        	font-style: italic;
+
+        	span { font: 400 var(--type-3) / 2 var(--fontMono); font-style: normal; text-transform: uppercase; letter-spacing: .06em; color: var(--inkSoft); }
+        }
+
+        /* ------------------
+          signatories: 8-bit high-score table
+        ------------------ */
+
+        .signatories {
+        	max-inline-size: 84rem;
+        	margin: 0 auto var(--space-10);
+        	padding: var(--space-7) var(--space-8);
+        	background: var(--sceneDeep);
+        	border: var(--px) solid var(--scenePixel);
+        	box-shadow: calc(var(--px) * 3) calc(var(--px) * 3) 0 var(--hard);
+
+        	h2 {
+        		font-size: var(--type-11);
+        		text-align: center;
+        		color: var(--paper);
+        		text-shadow: var(--px) var(--px) 0 var(--forest);
+        	}
+        }
+
+
+        .roster {
+        	list-style: none;
+        	padding: 0;
+        	font: 400 var(--type-3) / 1.4 var(--fontMono);
+        	margin-block-end: var(--space-6);
+
+        	li {
+        		display: grid;
+        		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 13ch;
+        		align-items: baseline;
+        		gap: var(--space-3);
+        		margin: 0;
+        		padding: var(--space-3) var(--space-3);
+        		border-block-end: 2px dashed var(--scenePixel);
+
+        		&:nth-child(even) { background: rgb(from var(--scenePixel) r g b / .35); }
+        	}
+
+        	a { color: var(--paper); font-weight: 600; text-decoration: underline; text-decoration-color: var(--forest); }
+        	a:hover { color: var(--lime); }
+        	.roster-themes { color: var(--mint); }
+        	.roster-years, .roster-head span:last-child { text-align: end; }
+        	.roster-years { color: rgb(from var(--paper) r g b / .6); font-size: var(--type-2); text-transform: uppercase; }
+        	li.roster-head { text-transform: uppercase; color: var(--lime); border-block-end-style: solid; span { font-size: var(--type-2); } }
+        }
+
+        .fineprint {
+        	margin-block: var(--space-5);
+        	font: 400 var(--type-2) / 1.6 var(--fontMono);
+        	color: rgb(from var(--paper) r g b / .6);
+        }
+
+        .sign-cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4); }
+        .sign-cta + .sign-cta { margin-block-start: var(--space-6); }
+
+        /* ------------------
+          footer: stepped pixel hills
+        ------------------ */
+        .site-footer {
+        	display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-3);
+        	padding: 12rem var(--space-6) var(--space-6);
+        	background:
+        		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 24' shape-rendering='crispEdges'%3E%3Cpath fill='%230E3D29' d='M0 24V14H6V11H12V8H20V6H28V8H34V11H40V9H48V12H56V14H64V24Z'/%3E%3Cpath fill='%230E5A3A' d='M0 24V18H8V16H16V17H24V15H32V13H38V15H46V17H56V18H64V24Z'/%3E%3C/svg%3E") top left / 256px 96px repeat-x,
+        		linear-gradient(transparent 95px, var(--forest) 95px);
+        	font: 400 var(--type-2) / 1.6 var(--fontMono);
+        	text-transform: uppercase;
+        	letter-spacing: .06em;
+        	color: var(--paper);
+
+        	p { margin: 0; }
+        	a { text-decoration: underline; }
+        }
+
+        /* ------------------
+          media queries
+        ------------------ */
+        @media (width <= 777px) {
+        	.hero, .site-footer { padding-inline: var(--space-4); }
+        	.letter {
+        		margin-inline: var(--space-3);
+        		padding: var(--space-6) var(--space-5);
+        	}
+        	.signatories {
+        		margin-inline: var(--space-3);
+        		padding: var(--space-6) var(--space-4);
+        	}
+        	.roster li { grid-template-columns: minmax(0, 1fr); gap: var(--space-1); }
+        	.roster .roster-years { text-align: start; }
+        	.roster .roster-head { display: none; }
+        	.roster .roster-years::after { content: " on the Theme Store"; }
+        	.asks > li {
+        		padding-inline-start: 0;
+        		&::before { position: static; display: inline-block; margin-block-end: var(--space-3); }
+        	}
+        }
+
+        /* sources: fine print under the letter */
+        .sources {
+        	margin-block-start: var(--space-7);
+        	padding-block-start: var(--space-5);
+        	border-block-start: 2px dashed var(--paperLine);
+        	font: 400 var(--type-2) / 1.6 var(--fontMono);
+        	color: var(--inkSoft);
+
+        	h2 { font-size: var(--type-2); margin: 0 0 var(--space-3); color: var(--inkSoft); }
+        	ol { margin: 0; padding-inline-start: 3ch; display: grid; gap: var(--space-2); }
+        	a { color: var(--ink); }
+        }
+    </style>
+</head>
+<body>
+    <a href="#mainContent" class="button visually-hidden-focus skipTo">Skip to content</a>
+    <div class="progress" aria-hidden="true"></div>
+
+    <div id="app">
+        <main id="mainContent">
+            <section class="hero" aria-labelledby="title">
+                <h1 id="title">An open letter to Shopify</h1>
+
+                <div class="hero-actions">
+                    <a href="#letter" class="button is-outline">Read the letter</a>
+                    <a href="#signed" class="button is-outline">See who signed</a>
+                    <a href="https://tally.so/r/VploAa" class="button" target="_blank" rel="noopener">Sign the open letter</a>
+                    <button type="button" class="button is-outline js" id="copyLink">Share</button>
+                    <span role="status" class="visually-hidden" id="copyStatus"></span>
+                </div>
+            </section>
+
+            <article class="letter" id="letter" aria-labelledby="title">
+                <dl class="memo">
+                    <div><dt>From</dt><dd>Theme Store partners</dd></div>
+                    <div><dt>To</dt><dd>Shopify leadership</dd></div>
+                    <div><dt>Date</dt><dd><time datetime="2026-12-18">18 December 2026</time></dd></div>
+                    <div><dt>Signatures</dt><dd>Open until <time datetime="2027-01-31">31 January 2027</time></dd></div>
+                </dl>
+
+                <div class="prose">
+                    <p class="salutation">To Shopify's leadership team,</p>
+
+                    <p>We are the theme partners who design, develop, and support the themes that merchants use to run their businesses on Shopify.</p>
+                    <p>Many of us have spent more than a decade building products exclusively for your platform. We have built companies, hired teams, and invested years of work in helping merchants succeed.</p>
+                    <p>Today, many of us are questioning whether we can continue to do so.</p>
+
+                    <h2>A marketplace under pressure</h2>
+                    <p>Many theme partners have experienced a sustained decline in sales and revenue. Some have already reduced their teams, postponed new products, or started looking for alternative sources of income.</p>
+                    <p>Increased competition, the growing use of AI to build storefronts, and changes in how merchants discover and purchase themes have all contributed to a more challenging market.</p>
+                    <p>Shopify has the data to assess the scale of this decline. We ask you to look at how the businesses behind the Theme Store have performed over the past few years.</p>
+                    <p>Since the Theme Store redesign, partners have repeatedly raised concerns about navigation, search results, recommendations, and the visibility of individual themes. Many of these concerns remain unresolved.</p>
+                    <p>Shopify requires us to distribute our themes exclusively through the Theme Store. Our businesses therefore depend heavily on how effectively Shopify helps merchants discover our products.</p>
+                    <p>Meanwhile, our business model has remained largely unchanged. Merchants purchase a theme once, while we continue to provide support, fix bugs, develop new features, and maintain compatibility with an evolving platform for years after the initial purchase.</p>
+                    <p class="pull">As sales decline, so does our ability to invest in the products that merchants depend on.</p>
+                    <p>When theme businesses can no longer sustain their teams, merchants face fewer updates, longer support times, and the risk of losing support altogether.</p>
+
+                    <h2>An uncertain future</h2>
+                    <p>We understand why Shopify is investing in AI and new ways for merchants to build their storefronts. We want to contribute to that future.</p>
+                    <p>With the introduction of Canvas, however, important questions remain about the future of the Theme Store, the compatibility of existing themes, and the commercial opportunities available to theme partners.</p>
+                    <p>Developing a new theme takes months of work and a substantial financial investment. Without a clearer understanding of where Shopify is heading, it becomes increasingly difficult to make those commitments.</p>
+
+                    <h2 id="requests">What we are asking for</h2>
+                    <ol class="asks">
+                        <li>
+                            <h3>Appoint a dedicated Theme Store Product Manager</h3>
+                            <p>Assign a dedicated Product Manager with the authority and resources to develop a sustainable business model, improve the Theme Store experience, and address technical issues.</p>
+                            <p>Restore direct and regular communication with theme partners. Consult us on decisions that affect our products, our customers, and our businesses.</p>
+                        </li>
+                        <li>
+                            <h3>Improve the Theme Store and third-party theme discovery</h3>
+                            <ul>
+                                <li>Give paid third-party themes greater visibility within the Shopify admin. Recommend relevant themes based on each merchant's product catalog, industry, and business needs.</li>
+                                <li>Improve the Theme Store's design, navigation, search, and filtering. Address outstanding issues from the redesign.</li>
+                                <li>Regularly rotate featured and related themes to give every theme a fair opportunity to reach merchants.</li>
+                                <li>Apply existing submission and review standards consistently, with greater emphasis on design diversity, meaningful product differentiation, and quality.</li>
+                                <li>Provide detailed theme performance analytics and aggregated marketplace data to help us understand merchant demand and make informed product decisions.</li>
+                                <li>Allow us to communicate directly with merchants, with their consent, both during theme trials and after purchase. This would help us answer questions, provide guidance, and better understand their needs.</li>
+                            </ul>
+                        </li>
+                        <li>
+                            <h3>Establish a sustainable business model</h3>
+                            <p>Temporarily restore the previous exemption from the 15% revenue share on the first $1 million in annual Theme Store revenue.</p>
+                            <p>This would give theme partners some financial breathing room as we adapt to changing market conditions and work together on a longer-term solution.</p>
+                            <p>Introduce additional revenue options, such as renewable support plans, paid major upgrades, and subscriptions. Give partners greater flexibility while respecting existing merchant entitlements.</p>
+                        </li>
+                        <li>
+                            <h3>Define the future of theme partners</h3>
+                            <p>Share your vision for the future of the Theme Store, the role of third-party themes, and how existing products will work with Shopify Canvas.</p>
+                            <p>We would welcome greater clarity on how we can prepare for these changes and where we should focus our future investments.</p>
+                            <p>Explore new commercial opportunities within Canvas, including premium starting themes and paid design skills, so that theme partners can continue to contribute to the future of Shopify.</p>
+                        </li>
+                    </ol>
+
+                    <h2>Looking ahead</h2>
+                    <p>We know that technology changes, markets evolve, and our businesses must adapt. We are prepared to do that.</p>
+                    <p>What we need is a viable business model today and a clearer understanding of our place in Shopify's future.</p>
+                    <p>We ask Shopify's leadership to acknowledge these concerns, respond to the four requests outlined above, and open a direct conversation with the theme partner community.</p>
+                    <p>We want to keep building on Shopify. We hope you will work with us to make that possible.</p>
+
+                    <p class="signoff"><span>The undersigned Theme Store Partners</span></p>
+                </div>
+
+                <footer class="sources" aria-labelledby="sourcesTitle">
+                    <h2 id="sourcesTitle" class="label">Sources</h2>
+                    <ol>
+                        <li><a href="https://www.shopify.com/partners/blog/theme-store-updates" rel="noopener">Shopify Partners blog, "Theme Store updates"</a> (13 June 2024): 15% revenue share on all theme earnings from 1 January 2025, the $1M subsidy phased out, and the theme discovery commitments.</li>
+                        <li><a href="https://shopify.dev/docs/storefronts/themes/store/revenue-share" rel="noopener">Shopify.dev, "Revenue share for Shopify Theme Store developers"</a>: the 15% applies to all themes listed on the Theme Store.</li>
+                        <li><a href="https://shopify.dev/docs/storefronts/themes/store/requirements" rel="noopener">Shopify.dev, "Theme Store requirements"</a>: themes listed on the Theme Store "can only be distributed through the Shopify Theme Store"; replies to merchants within two business days; critical bugs fixed immediately.</li>
+                        <li><a href="https://www.shopify.com/news/introducing-canvas" rel="noopener">Shopify News, "Introducing Canvas"</a> (1 October 2026).</li>
+                        <li><a href="https://community.shopify.dev/t/introducing-canvas-a-new-way-for-merchants-to-design-their-online-store-with-sidekick/38211" rel="noopener">Shopify Developer Community, "Introducing Canvas"</a> (1 October 2026): "deeply considering the role of the theme store".</li>
+                        <li><a href="https://community.shopify.dev/t/themes-with-new-tag-6-8-rows-on-page-1/27232" rel="noopener">Shopify Developer Community, "Themes with 'New' tag 6/8 rows on Page 1"</a> (15 December 2025): new themes fill six of the eight rows on page 1 of paid themes.</li>
+                        <li><a href="https://community.shopify.dev/t/theme-store-browse-themes/27873" rel="noopener">Shopify Developer Community, "Theme Store 'Browse Themes'"</a> (1 January 2026): the Browse Themes menu does not list the correct themes and cannot sort or filter them.</li>
+                        <li><a href="https://community.shopify.dev/t/home-page-still-excludes-themes/27874" rel="noopener">Shopify Developer Community, "Home Page Still Excludes Themes"</a> (1 January 2026): the "New to the Theme Store" slider shows only a few themes.</li>
+                        <li><a href="https://community.shopify.dev/t/shopify-partner-support/28626" rel="noopener">Shopify Developer Community, "Shopify Partner Support"</a> (22 January 2026): theme partners have no Partner Manager and no clear support channel.</li>
+                        <li><a href="https://community.shopify.dev/t/who-is-policing-the-presets-in-the-theme-store-industry-filter-abuse/32286" rel="noopener">Shopify Developer Community, "Who is policing the presets in the theme store? Industry filter abuse"</a> (16 March 2026): presets listed under the wrong industry in the Theme Store filters.</li>
+                        <li><a href="https://community.shopify.dev/t/theme-updates-not-working/32603" rel="noopener">Shopify Developer Community, "Theme updates not working"</a> (24 March 2026): theme updates remove merchants' customizations.</li>
+                        <li><a href="https://community.shopify.dev/t/has-anyone-noticed-a-sudden-drop-in-theme-sales-lately/32910" rel="noopener">Shopify Developer Community, "Has anyone noticed a sudden drop in theme sales lately?"</a> (2 April 2026): a partner reports daily theme sales at about half of the previous 12-month trend.</li>
+                        <li><a href="https://community.shopify.dev/t/theme-store-discovery-reduced-for-new-merchants/37670" rel="noopener">Shopify Developer Community, "Theme Store discovery reduced for new merchants"</a> (16 September 2026): the Theme Store card in the Shopify admin replaced by a free Shopify theme.</li>
+                        <li><a href="https://community.shopify.dev/t/is-this-real-theme-store-is-dead/38262" rel="noopener">Shopify Developer Community, "Is This Real? Theme store is dead?"</a> (3 October 2026): a partner reports that traffic to their theme on page 1 almost stopped.</li>
+                        <li><a href="https://community.shopify.dev/t/shopify-reconsider-the-15-revenue-share-to-give-theme-partners-some-breathing-room/39634" rel="noopener">Shopify Developer Community, "Shopify: Reconsider the 15% revenue share to give Theme Partners some breathing room"</a> (11 November 2026): a request to reduce or remove the 15% revenue share.</li>
+                    </ol>
+                </footer>
+            </article>
+
+            <section class="signatories" id="signed" aria-labelledby="signedTitle">
+                <h2 id="signedTitle">Signed by</h2>
+
+                <!--
+                SIGNERS: uncomment the list when the first verified partner signs.
+                Copy the row template once for each signer.
+                <ol class="roster">
+                    <li class="roster-head"><span>Partner</span><span>Themes</span><span>Years on the Theme Store</span></li>
+                    <li>
+                        <a href="PARTNER_URL">PARTNER_NAME</a>
+                        <span class="roster-themes">THEME_NAMES</span>
+                        <span class="roster-years">N years</span>
+                    </li>
+                </ol>
+                -->
+
+                <!--
+                <p class="fineprint">All signatures are verified by the organisers. Some partners have chosen to keep their participation confidential.</p>
+                -->
+
+                <div class="sign-cta">
+                    <a href="https://tally.so/r/VploAa" class="button" target="_blank" rel="noopener">Sign the open letter</a>
+                    <span class="label">Theme Store partners only</span>
+                </div>
+
+                <div class="sign-cta">
+                    <span class="label">Share the letter</span>
+                    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fthemepartners.org%2F" class="button is-outline" target="_blank" rel="noopener">LinkedIn</a>
+                    <a href="https://x.com/intent/post?text=An%20open%20letter%20to%20Shopify%27s%20leadership%20from%20Theme%20Store%20partners&amp;url=https%3A%2F%2Fthemepartners.org%2F" class="button is-outline" target="_blank" rel="noopener">X</a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <!-- <p>App developer? Sign <a href="https://partnerletter.dev/" rel="noopener">the app developers' letter</a></p> -->
+        </footer>
+    </div>
+
+    <script>
+        // Share: native share sheet on phones (cancel throws: ignore), else copy the link.
+        const button = document.getElementById("copyLink");
+        const status = document.getElementById("copyStatus");
+        button?.addEventListener("click", async () => {
+            const url = location.href.split("#")[0];
+            if (navigator.share) {
+                try { await navigator.share({ title: document.title, url }); } catch {}
+                return;
+            }
+            try {
+                await navigator.clipboard.writeText(url);
+                button.textContent = status.textContent = "Link copied";
+            } catch {
+                status.textContent = "Copy failed. Copy the address bar instead.";
+            }
+            setTimeout(() => { button.textContent = "Share"; }, 2000);
+        });
+    </script>
+</body>
+</html>
